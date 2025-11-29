@@ -36,3 +36,21 @@ with apt:
 .. include:: _includes/create-env-with-venv3.11.rst
 
 .. include:: _includes/install-and-setup-red-unix.rst
+
+---------------------------
+Geführte Installation (Skript)
+---------------------------
+
+Alternativ kannst du das Skript ``tools/pi_installer.py`` aus dem Projekt
+verwenden. Es führt die oben beschriebenen Schritte automatisiert auf einem
+Raspberry Pi aus, fragt benötigte Zugangsdaten (z. B. Bot-Token, YouTube- und
+Spotify-API-Schlüssel) ab und erstellt einen fertigen Invite-Link für deine
+Discord-Anwendung.
+
+.. prompt:: bash
+
+    python tools/pi_installer.py
+
+Das Skript legt eine Datei ``pi_install_notes.txt`` im aktuellen Verzeichnis
+an, in der die ausgeführten Schritte und die weiteren Audio-Konfigurations-
+Befehle aufgeführt sind.
